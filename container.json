@@ -2,7 +2,7 @@
   "version": 2,
   "data": {
     "alpine": {
-      "version": "20260805"
+      "version": "20261128"
     },
     "debian-latest": {
       "version": "13.8"
@@ -20,7 +20,7 @@
       "version": "3.13.18"
     },
     "ubuntu-latest": {
-      "version": "26.10"
+      "version": "27.04"
     }
   }
 }
