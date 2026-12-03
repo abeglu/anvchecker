@@ -116,16 +116,16 @@
       "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.2"
     },
     "kube-prometheus-stack": {
-      "version": "kube-prometheus-stack-94.4.0",
-      "gitref": "refs/tags/kube-prometheus-stack-94.4.0",
-      "revision": "abe17378ab3a8ffb10f1dfce4704b1a4d900a235",
-      "url": "https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-94.4.0"
+      "version": "kube-prometheus-stack-94.4.1",
+      "gitref": "refs/tags/kube-prometheus-stack-94.4.1",
+      "revision": "d301b26e1579a8aeadfaa22cc13692d8ebb3fffe",
+      "url": "https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-94.4.1"
     },
     "kubernetes-ingress": {
-      "version": "v3.4.1",
-      "gitref": "refs/tags/v3.4.1",
-      "revision": "703bfbcf96a3841192d89241c6e7c6191a82c1f8",
-      "url": "https://github.com/haproxytech/kubernetes-ingress/releases/tag/v3.4.1"
+      "version": "v3.4.2",
+      "gitref": "refs/tags/v3.4.2",
+      "revision": "f7f771c590db0a10c35d69c9ce0c7bdf31a88d53",
+      "url": "https://github.com/haproxytech/kubernetes-ingress/releases/tag/v3.4.2"
     },
     "lmd": {
       "version": "v2.9.3",
@@ -134,10 +134,10 @@
       "url": "https://github.com/sni/lmd/releases/tag/v2.9.3"
     },
     "local-path-provisioner": {
-      "version": "v0.0.37",
-      "gitref": "refs/tags/v0.0.37",
-      "revision": "49b2be8e26d6d34c9afaa21fa33108d2e82f8955",
-      "url": "https://github.com/rancher/local-path-provisioner/releases/tag/v0.0.37"
+      "version": "v0.0.38",
+      "gitref": "refs/tags/v0.0.38",
+      "revision": "d7a20f78bbe3a1a8e25cf47eb243c1ec95245849",
+      "url": "https://github.com/rancher/local-path-provisioner/releases/tag/v0.0.38"
     },
     "loki": {
       "version": "v4.0.0-rc.6",
