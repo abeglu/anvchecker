@@ -38,10 +38,10 @@
       "url": "https://github.com/cert-manager/cert-manager/releases/tag/v1.22.0-alpha.0"
     },
     "cloudnative-pg": {
-      "version": "v1.31.0-rc1",
-      "gitref": "refs/tags/v1.31.0-rc1",
-      "revision": "1a61c1ac9f8d18b31857a6ad874bd2021ae4309c",
-      "url": "https://github.com/cloudnative-pg/cloudnative-pg/releases/tag/v1.31.0-rc1"
+      "version": "v1.31.0-rc2",
+      "gitref": "refs/tags/v1.31.0-rc2",
+      "revision": "b48093a3ebf62735663be9cbc9cde083d51641fe",
+      "url": "https://github.com/cloudnative-pg/cloudnative-pg/releases/tag/v1.31.0-rc2"
     },
     "cluster-api": {
       "version": "v1.15.0-rc.1",
@@ -62,10 +62,10 @@
       "url": "https://github.com/kubernetes-sigs/cluster-api-operator/releases/tag/v0.30.1"
     },
     "cluster-api-provider-hetzner": {
-      "version": "v1.1.13",
-      "gitref": "refs/tags/v1.1.13",
-      "revision": "8b213e9a8f713c041c39d2b6818464a30d0af5a9",
-      "url": "https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.13"
+      "version": "v1.1.14",
+      "gitref": "refs/tags/v1.1.14",
+      "revision": "f018d7b5057cac3db92ec4aab96f373eb3a8a30a",
+      "url": "https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.14"
     },
     "external-dns": {
       "version": "v0.24.0",
@@ -116,10 +116,10 @@
       "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.2"
     },
     "kube-prometheus-stack": {
-      "version": "kube-prometheus-stack-94.4.1",
-      "gitref": "refs/tags/kube-prometheus-stack-94.4.1",
-      "revision": "d301b26e1579a8aeadfaa22cc13692d8ebb3fffe",
-      "url": "https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-94.4.1"
+      "version": "kube-prometheus-stack-94.5.0",
+      "gitref": "refs/tags/kube-prometheus-stack-94.5.0",
+      "revision": "92b403049c102deac4293ff27a723dc13150c125",
+      "url": "https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-94.5.0"
     },
     "kubernetes-ingress": {
       "version": "v3.4.2",
