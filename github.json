@@ -104,10 +104,10 @@
       "url": "https://github.com/clastix/kamaji/releases/tag/v1.0.0"
     },
     "kamaji-etcd": {
-      "version": "v0.18.1",
-      "gitref": "refs/tags/v0.18.1",
-      "revision": "9ae287d09128066ba5d999129e9311aa5500e383",
-      "url": "https://github.com/clastix/kamaji-etcd/releases/tag/v0.18.1"
+      "version": "v0.19.0",
+      "gitref": "refs/tags/v0.19.0",
+      "revision": "c7ffca2156c6fae0d2eb77cf5bd8cd1231de4422",
+      "url": "https://github.com/clastix/kamaji-etcd/releases/tag/v0.19.0"
     },
     "keycloak": {
       "version": "26.8.2",
