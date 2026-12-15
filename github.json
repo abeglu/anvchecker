@@ -14,10 +14,10 @@
       "url": "https://github.com/prometheus/alertmanager/releases/tag/v0.35.1"
     },
     "alloy": {
-      "version": "v1.23.0-rc.0",
-      "gitref": "refs/tags/v1.23.0-rc.0",
-      "revision": "9570061083f1723570598254d7fb115c7e5ce126",
-      "url": "https://github.com/grafana/alloy/releases/tag/v1.23.0-rc.0"
+      "version": "v1.23.0",
+      "gitref": "refs/tags/v1.23.0",
+      "revision": "79c9f9a8a312938a5652662fea82b92b7e69f752",
+      "url": "https://github.com/grafana/alloy/releases/tag/v1.23.0"
     },
     "aptly": {
       "version": "v1.6.3",
@@ -134,16 +134,16 @@
       "url": "https://github.com/sni/lmd/releases/tag/v2.9.3"
     },
     "local-path-provisioner": {
-      "version": "v0.0.39-rc1",
-      "gitref": "refs/tags/v0.0.39-rc1",
-      "revision": "8ff56a0776f0e89012177108bc9315d1a5f5ab5b",
-      "url": "https://github.com/rancher/local-path-provisioner/releases/tag/v0.0.39-rc1"
+      "version": "v0.0.39",
+      "gitref": "refs/tags/v0.0.39",
+      "revision": "21f7208e29e88c314e9bf29829860c44831bd57d",
+      "url": "https://github.com/rancher/local-path-provisioner/releases/tag/v0.0.39"
     },
     "loki": {
-      "version": "v4.0.0-rc.6",
-      "gitref": "refs/tags/v4.0.0-rc.6",
-      "revision": "1e98faf1f4861d57793ec5d418019e91157af306",
-      "url": "https://github.com/grafana/loki/releases/tag/v4.0.0-rc.6"
+      "version": "v4.0.0-rc.7",
+      "gitref": "refs/tags/v4.0.0-rc.7",
+      "revision": "c50494e6282ab2cfd3e09e54c4a9c3bcc7cf1db3",
+      "url": "https://github.com/grafana/loki/releases/tag/v4.0.0-rc.7"
     },
     "metrics-server": {
       "version": "v0.9.1",
