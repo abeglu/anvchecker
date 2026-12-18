@@ -26,16 +26,16 @@
       "url": "https://github.com/aptly-dev/aptly/releases/tag/v1.6.3"
     },
     "argocd": {
-      "version": "v3.6.6",
-      "gitref": "refs/tags/v3.6.6",
-      "revision": "3d73af9026d331c8f939192cf76d7114dd39d8b7",
-      "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.6"
+      "version": "v3.7.0-rc1",
+      "gitref": "refs/tags/v3.7.0-rc1",
+      "revision": "0a3faf03fece838743098530102654e711030ed5",
+      "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.7.0-rc1"
     },
     "cert-manager": {
-      "version": "v1.22.0-beta.0",
-      "gitref": "refs/tags/v1.22.0-beta.0",
-      "revision": "f8f90f094e73f9efbcae08a79695866afafa4d78",
-      "url": "https://github.com/cert-manager/cert-manager/releases/tag/v1.22.0-beta.0"
+      "version": "v1.22.0",
+      "gitref": "refs/tags/v1.22.0",
+      "revision": "68099f5c694ceed3fdbee465cb768e4b4442b445",
+      "url": "https://github.com/cert-manager/cert-manager/releases/tag/v1.22.0"
     },
     "cloudnative-pg": {
       "version": "v1.31.0",
@@ -44,10 +44,10 @@
       "url": "https://github.com/cloudnative-pg/cloudnative-pg/releases/tag/v1.31.0"
     },
     "cluster-api": {
-      "version": "v1.15.0",
-      "gitref": "refs/tags/v1.15.0",
-      "revision": "726b5f7dd56cdda15a3554680cb8c2b723e6b92a",
-      "url": "https://github.com/kubernetes-sigs/cluster-api/releases/tag/v1.15.0"
+      "version": "v1.15.1",
+      "gitref": "refs/tags/v1.15.1",
+      "revision": "d49cfdaca8889648d1fbb013e368309c53592ac1",
+      "url": "https://github.com/kubernetes-sigs/cluster-api/releases/tag/v1.15.1"
     },
     "cluster-api-addon-provider-helm": {
       "version": "v0.6.6",
@@ -110,22 +110,22 @@
       "url": "https://github.com/clastix/kamaji-etcd/releases/tag/v0.19.0"
     },
     "keycloak": {
-      "version": "26.8.2",
-      "gitref": "refs/tags/26.8.2",
-      "revision": "e514445f9dcdabc5bdcf67cab56c1e49655de067",
-      "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.2"
+      "version": "26.8.3",
+      "gitref": "refs/tags/26.8.3",
+      "revision": "877a59c2b810b774b743818e805d132983803b0c",
+      "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.3"
     },
     "kube-prometheus-stack": {
-      "version": "kube-prometheus-stack-96.2.1",
-      "gitref": "refs/tags/kube-prometheus-stack-96.2.1",
-      "revision": "a0d052b405491cfb05c461ef5e925d609a9b61c7",
-      "url": "https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.2.1"
+      "version": "kube-prometheus-stack-96.8.1",
+      "gitref": "refs/tags/kube-prometheus-stack-96.8.1",
+      "revision": "ec7b55e5c31d079682e3f19cd37284d11662043a",
+      "url": "https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.8.1"
     },
     "kubernetes-ingress": {
-      "version": "v3.4.3",
-      "gitref": "refs/tags/v3.4.3",
-      "revision": "ab310656e7f04a20f687e70d80d539f73c0b161e",
-      "url": "https://github.com/haproxytech/kubernetes-ingress/releases/tag/v3.4.3"
+      "version": "v3.4.4",
+      "gitref": "refs/tags/v3.4.4",
+      "revision": "ebf4afa5e1016bd148a5a3bc5d623a2e6d28a339",
+      "url": "https://github.com/haproxytech/kubernetes-ingress/releases/tag/v3.4.4"
     },
     "lmd": {
       "version": "v2.9.3",
@@ -146,10 +146,10 @@
       "url": "https://github.com/grafana/loki/releases/tag/v4.0.0-rc.7"
     },
     "metrics-server": {
-      "version": "v0.9.1",
-      "gitref": "refs/tags/v0.9.1",
-      "revision": "33266a7802311861439a2a474abf0952824c5339",
-      "url": "https://github.com/kubernetes-sigs/metrics-server/releases/tag/v0.9.1"
+      "version": "v0.9.2",
+      "gitref": "refs/tags/v0.9.2",
+      "revision": "d65fc240d2f5de07f60f6fc95c6cfa915592b094",
+      "url": "https://github.com/kubernetes-sigs/metrics-server/releases/tag/v0.9.2"
     },
     "mimir": {
       "version": "mimir-3.2.7",
@@ -211,10 +211,10 @@
       "url": "https://github.com/lilydjwg/nvchecker/releases/tag/v2.22"
     },
     "openbao": {
-      "version": "v2.7.3",
-      "gitref": "refs/tags/v2.7.3",
-      "revision": "0439ef5812538733afb277b4445a54706edc1db7",
-      "url": "https://github.com/openbao/openbao/releases/tag/v2.7.3"
+      "version": "v2.7.4",
+      "gitref": "refs/tags/v2.7.4",
+      "revision": "d4c90227aed1b223f313500d5aaccef7c39fdc3f",
+      "url": "https://github.com/openbao/openbao/releases/tag/v2.7.4"
     },
     "prometheus": {
       "version": "v3.17.0",
