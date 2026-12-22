@@ -110,16 +110,16 @@
       "url": "https://github.com/clastix/kamaji-etcd/releases/tag/v0.19.0"
     },
     "keycloak": {
-      "version": "26.8.3",
-      "gitref": "refs/tags/26.8.3",
-      "revision": "877a59c2b810b774b743818e805d132983803b0c",
-      "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.3"
+      "version": "26.8.4",
+      "gitref": "refs/tags/26.8.4",
+      "revision": "25276dfef2cd63ca74882346ba44a4d90cf31488",
+      "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.4"
     },
     "kube-prometheus-stack": {
-      "version": "kube-prometheus-stack-96.9.1",
-      "gitref": "refs/tags/kube-prometheus-stack-96.9.1",
-      "revision": "79b0dfcf08a99fc24e748ec7c7dc08af1c387aaf",
-      "url": "https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.1"
+      "version": "kube-prometheus-stack-96.9.3",
+      "gitref": "refs/tags/kube-prometheus-stack-96.9.3",
+      "revision": "c74bd1cb0cda00a237b5ab0dc2e825c68fc223d3",
+      "url": "https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.3"
     },
     "kubernetes-ingress": {
       "version": "v3.4.4",
