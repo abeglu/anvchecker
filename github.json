@@ -74,10 +74,10 @@
       "url": "https://github.com/kubernetes-sigs/external-dns/releases/tag/v0.24.0"
     },
     "grafana": {
-      "version": "v13.4.0",
-      "gitref": "refs/tags/v13.4.0",
-      "revision": "6211f8b4650534658fa1a81b8a14f3c5f57c8061",
-      "url": "https://github.com/grafana/grafana/releases/tag/v13.4.0"
+      "version": "v13.4.1",
+      "gitref": "refs/tags/v13.4.1",
+      "revision": "9df99bbcd531edf578ca232b04bea6726d86ca6c",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.4.1"
     },
     "harbor": {
       "version": "v2.16.0",
@@ -116,10 +116,10 @@
       "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.4"
     },
     "kube-prometheus-stack": {
-      "version": "kube-prometheus-stack-96.9.3",
-      "gitref": "refs/tags/kube-prometheus-stack-96.9.3",
-      "revision": "c74bd1cb0cda00a237b5ab0dc2e825c68fc223d3",
-      "url": "https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.3"
+      "version": "kube-prometheus-stack-96.9.4",
+      "gitref": "refs/tags/kube-prometheus-stack-96.9.4",
+      "revision": "a9355cc30d3e3b3b5e32738831a84de4bae5d51b",
+      "url": "https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.4"
     },
     "kubernetes-ingress": {
       "version": "v3.4.4",
@@ -277,10 +277,10 @@
       "url": "https://github.com/vmware-tanzu/velero-plugin-for-aws/releases/tag/v1.15.0"
     },
     "xray-core": {
-      "version": "v26.11.9",
-      "gitref": "refs/tags/v26.11.9",
-      "revision": "676eaf66f8f05d4d558ee7a74b4736623d3feeb9",
-      "url": "https://github.com/xtls/xray-core/releases/tag/v26.11.9"
+      "version": "v26.12.22",
+      "gitref": "refs/tags/v26.12.22",
+      "revision": "cb0b20ee851d7fd68a903756b0c6ae3cd6486349",
+      "url": "https://github.com/xtls/xray-core/releases/tag/v26.12.22"
     }
   }
 }
