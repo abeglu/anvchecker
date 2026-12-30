@@ -116,10 +116,10 @@
       "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.4"
     },
     "kube-prometheus-stack": {
-      "version": "kube-prometheus-stack-96.11.0",
-      "gitref": "refs/tags/kube-prometheus-stack-96.11.0",
-      "revision": "b00360314ab3737a48a39cd49736f06bf5ae0d96",
-      "url": "https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.11.0"
+      "version": "kube-prometheus-stack-96.11.2",
+      "gitref": "refs/tags/kube-prometheus-stack-96.11.2",
+      "revision": "ddc5f103cfcfc637ab1c29e61697a7b956b31071",
+      "url": "https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.11.2"
     },
     "kubernetes-ingress": {
       "version": "v3.4.4",
@@ -128,10 +128,10 @@
       "url": "https://github.com/haproxytech/kubernetes-ingress/releases/tag/v3.4.4"
     },
     "lmd": {
-      "version": "v2.9.3",
-      "gitref": "refs/tags/v2.9.3",
-      "revision": "58f808eb01882039d8e17e1b9e420ec4af62d385",
-      "url": "https://github.com/sni/lmd/releases/tag/v2.9.3"
+      "version": "v2.9.4",
+      "gitref": "refs/tags/v2.9.4",
+      "revision": "5f8b578f569dfd2170ba4bc2feddeec2d5e7b70b",
+      "url": "https://github.com/sni/lmd/releases/tag/v2.9.4"
     },
     "local-path-provisioner": {
       "version": "v0.0.39",
@@ -152,21 +152,21 @@
       "url": "https://github.com/kubernetes-sigs/metrics-server/releases/tag/v0.9.2"
     },
     "mimir": {
-      "version": "mimir-3.2.7",
-      "gitref": "refs/tags/mimir-3.2.7",
-      "url": "https://github.com/grafana/mimir/releases/tag/mimir-3.2.7"
+      "version": "mimir-3.2.8",
+      "gitref": "refs/tags/mimir-3.2.8",
+      "url": "https://github.com/grafana/mimir/releases/tag/mimir-3.2.8"
     },
     "mod-gearman-worker-go": {
-      "version": "v1.7.3",
-      "gitref": "refs/tags/v1.7.3",
-      "revision": "528d0de2e65b8eb03fbfc1c07b2bbfbe94521aae",
-      "url": "https://github.com/ConSol-Monitoring/mod-gearman-worker-go/releases/tag/v1.7.3"
+      "version": "v1.7.4",
+      "gitref": "refs/tags/v1.7.4",
+      "revision": "b8aa0c57986aaec1d7fa49ea546ad6a9a23e59b7",
+      "url": "https://github.com/ConSol-Monitoring/mod-gearman-worker-go/releases/tag/v1.7.4"
     },
     "mod_gearman": {
-      "version": "v5.3.0",
-      "gitref": "refs/tags/v5.3.0",
-      "revision": "fc279086b1888593b25394579ac00812e780722a",
-      "url": "https://github.com/sni/mod_gearman/releases/tag/v5.3.0"
+      "version": "v5.3.1",
+      "gitref": "refs/tags/v5.3.1",
+      "revision": "839cd8ad723249e4840b92b0ca08e3ba0b972eef",
+      "url": "https://github.com/sni/mod_gearman/releases/tag/v5.3.1"
     },
     "naemon-core": {
       "version": "v1.6.0",
