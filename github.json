@@ -116,10 +116,10 @@
       "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.4"
     },
     "kube-prometheus-stack": {
-      "version": "kube-prometheus-stack-96.11.2",
-      "gitref": "refs/tags/kube-prometheus-stack-96.11.2",
-      "revision": "ddc5f103cfcfc637ab1c29e61697a7b956b31071",
-      "url": "https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.11.2"
+      "version": "kube-prometheus-stack-96.14.0",
+      "gitref": "refs/tags/kube-prometheus-stack-96.14.0",
+      "revision": "c01069138c4821c67560af681bfc9a941bfb4d5d",
+      "url": "https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.14.0"
     },
     "kubernetes-ingress": {
       "version": "v3.4.4",
