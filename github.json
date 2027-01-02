@@ -2,10 +2,10 @@
   "version": 2,
   "data": {
     "Thruk": {
-      "version": "v3.34",
-      "gitref": "refs/tags/v3.34",
-      "revision": "7f296818914812d496c772e79e993ad8541668ec",
-      "url": "https://github.com/sni/Thruk/releases/tag/v3.34"
+      "version": "v3.36",
+      "gitref": "refs/tags/v3.36",
+      "revision": "63f174b64acce75f207fea043f5008ef784f543e",
+      "url": "https://github.com/sni/Thruk/releases/tag/v3.36"
     },
     "alertmanager": {
       "version": "v0.35.1",
@@ -62,10 +62,10 @@
       "url": "https://github.com/kubernetes-sigs/cluster-api-operator/releases/tag/v0.30.1"
     },
     "cluster-api-provider-hetzner": {
-      "version": "v1.1.15",
-      "gitref": "refs/tags/v1.1.15",
-      "revision": "6bd61b909ff15724456bf79874fa7451137805f5",
-      "url": "https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.15"
+      "version": "v1.1.16",
+      "gitref": "refs/tags/v1.1.16",
+      "revision": "775b153f5528922b319ff6dbdf9922c347ab0fa8",
+      "url": "https://github.com/syself/cluster-api-provider-hetzner/releases/tag/v1.1.16"
     },
     "external-dns": {
       "version": "v0.24.0",
@@ -116,10 +116,10 @@
       "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.4"
     },
     "kube-prometheus-stack": {
-      "version": "kube-prometheus-stack-96.14.0",
-      "gitref": "refs/tags/kube-prometheus-stack-96.14.0",
-      "revision": "c01069138c4821c67560af681bfc9a941bfb4d5d",
-      "url": "https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.14.0"
+      "version": "kube-prometheus-stack-97.3.1",
+      "gitref": "refs/tags/kube-prometheus-stack-97.3.1",
+      "revision": "fa610f0dd7563460a976d9830a1a1153eaad2cbb",
+      "url": "https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-97.3.1"
     },
     "kubernetes-ingress": {
       "version": "v3.4.4",
@@ -277,10 +277,10 @@
       "url": "https://github.com/vmware-tanzu/velero-plugin-for-aws/releases/tag/v1.15.0"
     },
     "xray-core": {
-      "version": "v26.12.22",
-      "gitref": "refs/tags/v26.12.22",
-      "revision": "cb0b20ee851d7fd68a903756b0c6ae3cd6486349",
-      "url": "https://github.com/xtls/xray-core/releases/tag/v26.12.22"
+      "version": "v26.12.31",
+      "gitref": "refs/tags/v26.12.31",
+      "revision": "b1ed35bdafa1625a8764fe8df95009fc66df0841",
+      "url": "https://github.com/xtls/xray-core/releases/tag/v26.12.31"
     }
   }
 }
